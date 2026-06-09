@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:PATH -split \";\" | Where-Object { $_ -match \"java|jdk|jre|maven|mvn\" }; Get-ChildItem \"C:\\\\Users\\\\thiag\\\\.m2\\\\repository\\\\org\\\\springframework\" -Depth 0 -ErrorAction SilentlyContinue | Select-Object Name -First 5)",
+      "PowerShell(java -version)",
+      "PowerShell(mvn -version)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match \"Java|Eclipse|JDK|JRE\" } | Select-Object FullName; Get-ChildItem \"C:\\\\Program Files\\\\Eclipse Adoptium\" -ErrorAction SilentlyContinue | Select-Object FullName)",
+      "PowerShell(& \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\\\\bin\\\\java.exe\" -version)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\thiag\" -Directory | Select-Object Name; Get-ChildItem \"C:\\\\Users\\\\thiag\\\\AppData\\\\Local\" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match \"maven|mvn\" } | Select-Object Name)",
+      "PowerShell($javaHome = \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\"; $env:JAVA_HOME = $javaHome; $env:PATH = \"$javaHome\\\\bin;$env:PATH\"; $mvnUrl = \"https://downloads.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip\"; $dest = \"$env:TEMP\\\\maven.zip\"; $mvnDir = \"C:\\\\tmp\\\\maven\"; Write-Host \"JAVA_HOME set: $env:JAVA_HOME\")",
+      "PowerShell($javaHome = \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\"; $env:JAVA_HOME = $javaHome; $env:PATH = \"$javaHome\\\\bin;$env:PATH\"; $dest = \"$env:TEMP\\\\maven.zip\"; Write-Host \"Baixando Maven...\"; Invoke-WebRequest \"https://downloads.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip\" -OutFile $dest; Write-Host \"Download concluído: $\\(Get-Item $dest | Select-Object -ExpandProperty Length\\) bytes\")",
+      "PowerShell($javaHome = \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\"; $env:JAVA_HOME = $javaHome; $env:PATH = \"$javaHome\\\\bin;$env:PATH\"; $dest = \"$env:TEMP\\\\maven.zip\"; Invoke-WebRequest \"https://archive.apache.org/dist/maven/maven-3/3.9.6/binaries/apache-maven-3.9.6-bin.zip\" -OutFile $dest; Write-Host \"OK: $\\(Test-Path $dest\\)\")",
+      "PowerShell($javaHome = \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\"; $env:JAVA_HOME = $javaHome; $dest = \"$env:TEMP\\\\maven.zip\"; $mvnDir = \"$env:TEMP\\\\maven\"; if \\(Test-Path $mvnDir\\) { Remove-Item $mvnDir -Recurse -Force }; Expand-Archive $dest -DestinationPath $mvnDir; $mvnBin = \\(Get-ChildItem $mvnDir -Directory | Select-Object -First 1\\).FullName + \"\\\\bin\"; $env:PATH = \"$javaHome\\\\bin;$mvnBin;$env:PATH\"; mvn -version)",
+      "PowerShell($javaHome = \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\"; $env:JAVA_HOME = $javaHome; $mvnBin = \"$env:TEMP\\\\maven\\\\apache-maven-3.9.6\\\\bin\"; $env:PATH = \"$javaHome\\\\bin;$mvnBin;$env:PATH\"; Set-Location \"C:\\\\Users\\\\thiag\\\\OneDrive\\\\Desktop\\\\Sentinela\\\\api\"; mvn test -Dfile.encoding=UTF-8 2>&1 | Select-Object -Last 60)",
+      "PowerShell($javaHome = \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\"; $env:JAVA_HOME = $javaHome; $mvnBin = \"$env:TEMP\\\\maven\\\\apache-maven-3.9.6\\\\bin\"; $env:PATH = \"$javaHome\\\\bin;$mvnBin;$env:PATH\"; Set-Location \"C:\\\\Users\\\\thiag\\\\OneDrive\\\\Desktop\\\\Sentinela\\\\api\"; mvn test 2>&1 | Select-Object -Last 80)",
+      "PowerShell($javaHome = \"C:\\\\Program Files \\(x86\\)\\\\zulu17.66.19-ca-jdk17.0.19-win_x64\"; $env:JAVA_HOME = $javaHome; $mvnBin = \"$env:TEMP\\\\maven\\\\apache-maven-3.9.6\\\\bin\"; $env:PATH = \"$javaHome\\\\bin;$mvnBin;$env:PATH\"; Set-Location \"C:\\\\Users\\\\thiag\\\\OneDrive\\\\Desktop\\\\Sentinela\\\\api\"; Start-Process -FilePath \"cmd.exe\" -ArgumentList \"/c\", \"set JAVA_HOME=$javaHome && set PATH=$javaHome\\\\bin;$mvnBin;%PATH% && mvn spring-boot:run\" -WorkingDirectory \"C:\\\\Users\\\\thiag\\\\OneDrive\\\\Desktop\\\\Sentinela\\\\api\" -WindowStyle Normal; Write-Host \"Processo iniciado. Aguarde ~15s para a API subir na porta 8080.\")",
+      "PowerShell(netstat -ano)",
+      "PowerShell(Test-Path \"$env:TEMP\\\\maven\\\\apache-maven-3.9.6\\\\bin\\\\mvn.cmd\")"
+    ]
+  }
+}

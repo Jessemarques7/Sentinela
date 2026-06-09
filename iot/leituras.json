@@ -1,0 +1,98 @@
+[
+  {
+    "sensorId": 1,
+    "tipo": "nivel_agua",
+    "valor": 78.8,
+    "unidade": "%",
+    "lido_em": "2026-06-07T22:08:40",
+    "critico": true
+  },
+  {
+    "sensorId": 2,
+    "tipo": "fumaca",
+    "valor": 271.6,
+    "unidade": "ppm",
+    "lido_em": "2026-06-07T22:08:40",
+    "critico": false
+  },
+  {
+    "sensorId": 3,
+    "tipo": "precipitacao",
+    "valor": 37.5,
+    "unidade": "mm/h",
+    "lido_em": "2026-06-07T22:08:40",
+    "critico": false
+  },
+  {
+    "sensorId": 1,
+    "tipo": "nivel_agua",
+    "valor": 44.3,
+    "unidade": "%",
+    "lido_em": "2026-06-07T22:08:41",
+    "critico": false
+  },
+  {
+    "sensorId": 2,
+    "tipo": "fumaca",
+    "valor": 690.4,
+    "unidade": "ppm",
+    "lido_em": "2026-06-07T22:08:41",
+    "critico": true
+  },
+  {
+    "sensorId": 3,
+    "tipo": "precipitacao",
+    "valor": 29.1,
+    "unidade": "mm/h",
+    "lido_em": "2026-06-07T22:08:41",
+    "critico": false
+  },
+  {
+    "sensorId": 1,
+    "tipo": "nivel_agua",
+    "valor": 99.3,
+    "unidade": "%",
+    "lido_em": "2026-06-07T22:08:42",
+    "critico": true
+  },
+  {
+    "sensorId": 2,
+    "tipo": "fumaca",
+    "valor": 602.0,
+    "unidade": "ppm",
+    "lido_em": "2026-06-07T22:08:42",
+    "critico": true
+  },
+  {
+    "sensorId": 3,
+    "tipo": "precipitacao",
+    "valor": 26.7,
+    "unidade": "mm/h",
+    "lido_em": "2026-06-07T22:08:42",
+    "critico": false
+  },
+  {
+    "sensorId": 1,
+    "tipo": "nivel_agua",
+    "valor": 71.5,
+    "unidade": "%",
+    "lido_em": "2026-06-07T22:08:43",
+    "critico": false
+  },
+  {
+    "sensorId": 2,
+    "tipo": "fumaca",
+    "valor": 392.5,
+    "unidade": "ppm",
+    "lido_em": "2026-06-07T22:08:43",
+    "critico": false
+  },
+  {
+    "sensorId": 3,
+    "tipo": "precipitacao",
+    "valor": 38.7,
+    "unidade": "mm/h",
+    "lido_em": "2026-06-07T22:08:43",
+    "critico": false
+  }
+]

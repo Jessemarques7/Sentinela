@@ -1,0 +1,5 @@
+br\com\sentinela\api\controller\AbrigoControllerTest.class
+br\com\sentinela\api\controller\AuthControllerTest.class
+br\com\sentinela\api\controller\UsuarioControllerTest.class
+br\com\sentinela\api\controller\OcorrenciaControllerTest.class
+br\com\sentinela\api\controller\SensorIotControllerTest.class
